@@ -48,3 +48,14 @@ Fuentes
 - [Reglas de seguridad de Firestore](https://firebase.google.com/docs/firestore/security/rules-conditions)
 - [Cambios en tiempo real](https://firebase.google.com/docs/firestore/query-data/listen)
 - [Autenticación con Google en Android](https://firebase.google.com/docs/auth/android/google-signin)
+
+
+
+## Licencia
+
+Los materiales de documentación, diseños y recursos originales de Washify se encuentran bajo la licencia Creative Commons Atribución 4.0 Internacional (CC BY 4.0).
+
+Consulta el archivo [LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md) para conocer sus condiciones.
+
+Más información: https://creativecommons.org/licenses/by/4.0/deed.es
+
