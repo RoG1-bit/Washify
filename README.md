@@ -59,3 +59,10 @@ Consulta el archivo [LICENSE-CC-BY-4.0.md](LICENSE-CC-BY-4.0.md) para conocer su
 
 Más información: https://creativecommons.org/licenses/by/4.0/deed.es
 
+## Mockups de Washify
+
+Diseños de las seis pantallas principales
+de la aplicación, realizados en Figma.
+
+[Ver mockups en Figma](https://www.figma.com/design/Lgvy4XcDXjUJlxcpOKfrG3)
+
